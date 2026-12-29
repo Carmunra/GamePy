@@ -1,7 +1,5 @@
 from random import randint
 
-import self as self
-
 
 class Calcular:
 
